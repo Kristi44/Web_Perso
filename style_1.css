@@ -1,0 +1,412 @@
+body{
+    background-color: rgb(1, 1, 14);
+    margin:0px;
+    color: aliceblue;
+}
+
+.navbar ul{
+    list-style-type: none;
+    padding: 0px;
+    margin: 0px;
+    display: flex;
+    justify-content: right;
+    gap: 20px;
+    overflow: hidden;
+    
+}
+
+.navbar a{
+    text-decoration: none;
+    color: rgb(69, 107, 141);
+    padding: 15px;
+    display: block;
+    text-align: center;    
+}
+
+.navbar a:hover{
+    background-color: rgb(48, 95, 141);
+}
+
+
+
+.navbar li{
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+
+}
+
+.dispo{
+    border: 2px dashed aqua; /* bordures interrompues */
+    border-radius: 40px;     /* forme ovale */
+
+    padding: 10px 25px;      /* espace intérieur */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: fit-content;      /* l'ovale s'adapte au texte */
+    margin: auto;
+
+    color: aqua;
+    text-align: center;
+    margin-bottom: 5%;
+
+    font-family: Space Mono;
+}
+
+.dispo h4{
+    margin: 0;
+}
+
+.titre{
+    color: azure;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+}
+
+.titre h1 {
+    font-size: 80px;          /* taille du titre principal */
+    font-family: 'Anta';  /* change la police ici */
+    color:azure;              /* couleur du texte */
+    margin: 0;                /* supprime marges par défaut */
+}
+
+.titre h2 {
+    font-size: 40px;          /* taille du sous-titre */
+    font-family: 'Anta'; /* police différente si tu veux */
+    color:cyan;
+    margin: 5px 0 0 0;        /* petit espace au-dessus seulement */
+}
+
+.but{
+    color: gray;
+    display: flex;
+    justify-content: center;
+    font-family: 'Space Mono';
+
+}
+
+
+.moi{display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    font-family: 'Space Mono';
+    font-size: 17px;
+    margin: 30px;
+    margin-left: 10%;
+    margin-right: 10%;
+    
+}
+
+.moi h1{
+    width: 100%;
+    color:azure;
+    border-bottom: none;
+    font-family: GoldMan;
+}
+
+.boutons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap :  15px ;
+    margin-top: 40px; /* espace au-dessus des boutons */
+}
+
+#proj, #contact{
+    background-color: rgb(23, 158, 200);
+    
+    border: 2px solid rgb(21, 5, 114); /* bordures interrompues */
+    border-radius: 20px;     /* forme ovale */
+
+    padding: 10px 25px;      /* espace intérieur */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: fit-content;      /* l'ovale s'adapte au texte */
+    color: azure;
+    text-align: center;
+
+    font-family: 'Goldman';
+
+}
+
+/* Effet hover néon */
+#proj:hover, #contact:hover{
+    box-shadow: 0 0 10px rgb(21, 5, 114), 0 0 20px rgb(21, 5, 114), 0 0 30px rgb(21, 5, 114);
+    color: white;
+    border-color: rgb(77, 77, 255);
+}
+
+.arrow {
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 20px solid cyan;
+    margin: 0 auto 20px auto;          /* centre horizontalement */
+    animation: bounce 1s infinite alternate;
+}
+
+/* Animation de la flèche */
+@keyframes bounce {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(10px); }
+}
+
+.icons{
+    display: flex;
+    margin-top: 40px ;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    color: gray;
+}
+
+.icons i{
+    color: cyan;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.icons i:hover{
+    color: #4D4DFF;
+    text-shadow: 0 0 5px #4D4DFF, 0 0 10px #4D4DFF, 0 0 15px #4D4DFF;
+    cursor: pointer;
+}
+
+.projects {
+    display: flex;
+    flex-wrap: wrap;        /* passe à la ligne si ça déborde */
+    justify-content: left;  /* centre horizontalement */
+    align-items: left;
+    gap: 20px;                /* espace entre les cartes */
+    margin-top: 40px;
+    font-family: 'Space Mono';
+    margin-left: 10%;
+    margin-right: 10%;
+    
+}
+.projects h3{
+    width: 100%;
+    text-align: left;
+    font-size: 40px;
+    font-family: 'Goldman';
+    margin-bottom: 0;             /* prend toute la largeur du conteneur */
+}
+
+.projects .box1 h4{
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+.projects .descr{
+    text-align: left;
+}
+
+.projects .box1 .bottom_but{
+    display: flex;
+    justify-content: space-between;
+    gap: 354px;
+    margin-top: auto;
+}
+
+/* Styles pour chaque boîte de projet */
+.projects .box1 {
+    width: 31%;
+    height: 15%;
+    border-radius: 20px;
+    border: 1px solid gray;
+
+    display: flex;
+    flex-direction: column;    /* titre en haut, icônes en bas */
+    
+    justify-content: flex-start;
+    align-items: center;
+    
+    padding-left:10px;
+    padding-right:10px ;
+    padding-bottom: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    background-color: rgb(12, 12, 15); /* optionnel pour style néon */
+}
+
+.projects .box1:hover {
+    box-shadow: 0 0 10px rgb(7, 45, 45), 0 0 5px cyan, 0 0 5px cyan;
+    transform: translateY(-5px);
+}
+
+
+.project_finance{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    gap: 20px;
+    font-family: 'Space Mono';
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.project_finance h3{
+    width: 100%;
+    text-align: left;
+    font-size: 40px;
+    font-family: 'GoldMan';
+    margin-bottom: 0px;
+    margin-top: 70px;
+}
+
+
+.project_finance .box2 .bottom_but{
+    display: flex;
+    margin-top: auto;
+    justify-content: space-between;
+    gap: 385px;
+}
+
+.project_finance .box2 {
+
+    width: 463px;
+    height: 180px;
+    border-radius: 20px;
+    border: 1px solid gray;
+    display: flex;
+    flex-direction: column;    /* titre en haut, icônes en bas */
+    justify-content: flex-start;
+
+    padding: 10px;
+    text-align: center;
+    transition: all 0.3s ease;
+    background-color: rgb(12, 12, 15); /* optionnel pour style néon */
+    color: azure;
+}
+
+
+.project_finance .box2 h4{
+    margin-top: 0px;
+    margin-bottom: 15px;
+}
+
+
+
+.project_finance .box2:hover {
+    box-shadow: 0 0 5px rgb(7, 45, 45), 0 0 5px cyan, 0 0 5px cyan;
+    transform: translateY(-5px);
+}
+
+
+.stack_tech{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: left;
+    align-items: left;
+    gap: 20px;
+    font-family: 'Space Mono';
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.stack_tech h3{
+    width: 100%;
+    font-family: 'Goldman';
+    font-size: 40px;
+    text-align: left;
+    margin-bottom: 0px;
+    margin-top: 70px;
+}
+
+/* Chaque boîte */
+.stack_tech .box3{
+    width: 463px;
+    height:135px ;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid gray;
+    background-color: rgb(12, 12, 15);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+}
+
+/* Titre de chaque boîte */
+.stack_tech .box3 h4{
+    color: azure;
+    margin-top: 1px;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+/* Liste horizontale dans chaque boîte */
+.stack_tech .box3 ul {
+    list-style: none;           /* supprime les puces */
+    padding: 0;
+    margin: 0;
+    display: flex;              /* disposition horizontale */
+    flex-wrap: wrap;            /* passe à la ligne si ça déborde */
+    gap: 10px;                  /* espace entre les ovales */
+    justify-content: center;    /* centre horizontalement */
+
+}
+
+
+/* Chaque élément de liste en ovale */
+.stack_tech .box3 ul li {
+    border: 0.5px solid gray;
+    border-radius: 50px;
+    padding: 6px 15px;
+    color: azure;
+    background-color: rgb(17, 17, 23);
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+    white-space: nowrap;        /* empêche le texte de se casser dans l’ovale */
+}
+
+.contact2{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: none;
+}
+.contact2 .bouton_contact{
+    border: solid;
+    border-radius:  50px ;
+    padding: 10px;
+    font-size: 30px;
+    background-color: #0066FF;
+    margin-bottom: 100px;
+
+}
+
+.opp{
+    margin-top: 0px;
+    margin-bottom: 40px;
+    font-family: 'Space Mono';
+    font-size: 15px;
+    color: gray;
+}
+
+.contact2 h2{
+    color:azure;
+    margin-top: 50px;
+    font-size: 40px;
+    font-family: 'Space Mono';
+}
+
+
+footer{
+    background-color: rgb(4, 4, 65);
+    text-align: center;
+    color:gray;
+}
